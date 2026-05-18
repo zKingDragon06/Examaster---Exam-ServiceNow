@@ -1,0 +1,830 @@
+[
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 1,
+    "question": "A CMDB Architect intends to build a CMDB using CSDM guidance. Which CMDB tables will the architect use to build the CSDM sell/consume domain?",
+    "explanation": "The CSDM Sell/Consume domain (Service Consumption) contains Business Service Offerings and Business Services. These represent the services offered to and consumed by the business. Business Capability and Information Object belong to the Design domain, while Application Service and Technology Management Service/Offering belong to the Service Delivery (Manage Technical Services) domain.",
+    "options": [
+      { "letter": "A", "text": "Business Service Offering, Business Service", "correct": true },
+      { "letter": "B", "text": "Business Capability, Information Object, Business Application", "correct": false },
+      { "letter": "C", "text": "Application Service, Technology Management Service (Technical Service), Technology Management Offering (Technical Service Offering)", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 2,
+    "question": "Drag and drop the application service type to the best description. (Dynamic CI Group, Service Mapping (Connection Suggestions), Service Mapping (Top-down), Tag-Based)",
+    "explanation": "Service Mapping (Top-down) uses patterns and is recommended for mission-critical applications requiring a precise approach. Tag-Based is best fit for cloud-native, container-based, and machine environments. Service Mapping (Connection Suggestions) uses traffic-based connections to suggest mappings. Dynamic CI Group uses filter criteria to group CIs dynamically.",
+    "options": [
+      { "letter": "A", "text": "Service Mapping (Top-down) → Recommended for mission-critical applications, requires a precise approach using patterns", "correct": true },
+      { "letter": "B", "text": "Tag-Based → Best fit to map cloud-native, container-based, machine environments", "correct": true },
+      { "letter": "C", "text": "Service Mapping (Connection Suggestions) → Uses traffic-based connection suggestions", "correct": true },
+      { "letter": "D", "text": "Dynamic CI Group → Groups CIs based on filter criteria", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 3,
+    "question": "A CMDB Administrator would like to minimize stale CIs in the CMDB. Which CMDB Health Dashboard scorecard displays this information?",
+    "explanation": "The Correctness KPI on the CMDB Health Dashboard measures stale CIs (CIs that haven't been updated recently by discovery or other sources). Completeness measures required attributes being populated. Compliance measures whether CIs meet identification rules and have no duplicates.",
+    "options": [
+      { "letter": "A", "text": "Completeness", "correct": false },
+      { "letter": "B", "text": "Correctness", "correct": true },
+      { "letter": "C", "text": "Compliance", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 4,
+    "question": "A CMDB Data Owner has requested better insights on the different data sources that make up the CMDB data set. The Platform Owner knows that the new Service Graph Connector Central plugin is just what is needed. After installing the plugin, what workspace will have the new Service Graph Connector Central tab available?",
+    "explanation": "After installing the Service Graph Connector Central plugin, the new tab becomes available in the CMDB Workspace, providing centralized visibility into all data sources feeding the CMDB.",
+    "options": [
+      { "letter": "A", "text": "Service Graph Connector Workspace", "correct": false },
+      { "letter": "B", "text": "CMDB Workspace", "correct": true },
+      { "letter": "C", "text": "Discovery Admin Workspace", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 5,
+    "question": "A Configuration Manager needs to enable a CMDB Data Manager policy to remove records from a CI Class while retaining the ability to restore them within a specified period. Which policy type should the Configuration Manager create?",
+    "explanation": "The Archive policy removes records from a CI class but retains them in an archive table where they can be restored within a specified period. Delete permanently removes records. Retire changes lifecycle state. Certification validates attribute accuracy.",
+    "options": [
+      { "letter": "A", "text": "Certification", "correct": false },
+      { "letter": "B", "text": "Delete", "correct": false },
+      { "letter": "C", "text": "Retire", "correct": false },
+      { "letter": "D", "text": "Archive", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 6,
+    "question": "A CMDB Administrator is asked to clean up the CMDB duplicates. What is the preferred way to manage this task?",
+    "explanation": "The de-duplication dashboard on the CMDB Workspace is the preferred way to manage duplicate CIs, providing centralized visibility and bulk remediation tools. My Tasks shows individual tasks but lacks the centralized view. The de-duplication task module shows individual tasks but isn't the preferred approach.",
+    "options": [
+      { "letter": "A", "text": "My Tasks in the Application Navigator", "correct": false },
+      { "letter": "B", "text": "The de-duplication task module", "correct": false },
+      { "letter": "C", "text": "The de-duplication dashboard on the CMDB workspace", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 7,
+    "question": "A Business Relationship Manager in an organization wants to implement Service Portfolio Management (SPM) and to present offerings to business consumers. Which CSDM Domain does this align with?",
+    "explanation": "Service Portfolio Management and presenting offerings to business consumers aligns with the Service Consumption (Sell/Consume) domain in CSDM, which contains Business Service Offerings consumed by the business.",
+    "options": [
+      { "letter": "A", "text": "Build and Integration (Build)", "correct": false },
+      { "letter": "B", "text": "Service Consumption (Sell/Consume)", "correct": true },
+      { "letter": "C", "text": "Design and Planning (Design)", "correct": false },
+      { "letter": "D", "text": "Service Delivery", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 8,
+    "question": "A Service Owner needs to view related items, such as Active Incidents and Planned Changes, directly on the home node of the Unified Map. Which work area would allow the Service Owner to meet this goal?",
+    "explanation": "The Contextual side panel in the Unified Map displays related items like Active Incidents, Planned Changes, and other relevant context for the selected home node CI.",
+    "options": [
+      { "letter": "A", "text": "Tool box", "correct": false },
+      { "letter": "B", "text": "Map", "correct": false },
+      { "letter": "C", "text": "Contextual side panel", "correct": true },
+      { "letter": "D", "text": "Content controls", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 9,
+    "question": "Which are CMDB Data Manager end of life policy types? (Choose 2 options)",
+    "explanation": "The CMDB Data Manager end-of-life policy types are Retire and Archive. Retire changes the CI lifecycle state to retired, while Archive moves records to archive tables for later restoration. Lost, Decommission, and Disposed are not policy types in Data Manager.",
+    "options": [
+      { "letter": "A", "text": "Retire", "correct": true },
+      { "letter": "B", "text": "Lost", "correct": false },
+      { "letter": "C", "text": "Decommission", "correct": false },
+      { "letter": "D", "text": "Disposed", "correct": false },
+      { "letter": "E", "text": "Archive", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 10,
+    "question": "A CMDB Administrator wants to leverage the CMDB Data Foundations Dashboard. What are benefits of using this application? (Choose 2 options)",
+    "explanation": "The CMDB Data Foundations Dashboard checks that important data is valid and properly configured, and provides playbooks to assist in the remediation of potential risks. It does not provide a custom metric framework (that's CMDB Health) nor does it automate remediation.",
+    "options": [
+      { "letter": "A", "text": "Has a framework to create custom metrics for the CMDB", "correct": false },
+      { "letter": "B", "text": "Checks that important data is valid and properly configured", "correct": true },
+      { "letter": "C", "text": "Provides playbooks to assist in the remediation of potential risks", "correct": true },
+      { "letter": "D", "text": "Uses automation to remediate potential risks", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 11,
+    "question": "A CMDB Configuration Manager intends to implement CMDB Data Manager delete and archive policies for all server records in the New York datacenter. In which lifecycle state would servers be affected by these new policies?",
+    "explanation": "CMDB Data Manager delete and archive policies (end-of-life policies) are applied to CIs in the End of Life - Retired lifecycle state. Records must first be retired before they can be archived or deleted.",
+    "options": [
+      { "letter": "A", "text": "End of Life - Retired", "correct": true },
+      { "letter": "B", "text": "Missing - Stolen", "correct": false },
+      { "letter": "C", "text": "Inventory - Available", "correct": false },
+      { "letter": "D", "text": "In any lifecycle state", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 12,
+    "question": "A Configuration Manager wants to explore ServiceNow CMDB 360 saved queries to see if the reports can assist with managing of CMDB data. What insights are gained from CMDB 360 queries? (Choose 2 options)",
+    "explanation": "CMDB 360/Multisource CMDB provides insights into gaps in attribute data from different data sources (which sources are missing attribute data) and different attribute values from different data sources (where sources disagree on values). It does not show unique CIs, orphan CIs, or duplicates - those are addressed by other CMDB tools.",
+    "options": [
+      { "letter": "A", "text": "Unique CIs created from different data sources", "correct": false },
+      { "letter": "B", "text": "Gaps in attribute data from different data sources", "correct": true },
+      { "letter": "C", "text": "Different attribute values from different data sources", "correct": true },
+      { "letter": "D", "text": "Orphan CIs created from different data sources", "correct": false },
+      { "letter": "E", "text": "Duplicate configuration items from different data sources", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 13,
+    "question": "The CMDB Configuration Management team wants to manage de-duplication tasks generated from data ingested into the CMDB via the Identification and Reconciliation Engine (IRE). In which area of the CMDB Workspace can they locate these de-duplication tasks?",
+    "explanation": "De-duplication tasks generated by IRE are located in the Important actions tile under the Home tab of the CMDB Workspace, where administrators can view and act on critical CMDB items requiring attention.",
+    "options": [
+      { "letter": "A", "text": "Total status tile under the My Work tab", "correct": false },
+      { "letter": "B", "text": "CMDB feature adoption tile under the Insights tab", "correct": false },
+      { "letter": "C", "text": "Important actions tile under the Home tab", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 14,
+    "question": "An organization needs to maintain non-discoverable attributes, such as warranty expiration dates, for hardware CIs. These attributes are not updated by automated discovery tools. What method ensures these attributes are accurately maintained for all CIs?",
+    "explanation": "For non-discoverable attributes like warranty expiration dates, a scheduled data import to update the attributes from an external source (such as a vendor warranty system) is the recommended approach. Creating a new CI class isn't needed for attributes. The Reconciliation Engine doesn't update non-discoverable attributes on its own.",
+    "options": [
+      { "letter": "A", "text": "Use a scheduled data import to update the attributes from an external source", "correct": true },
+      { "letter": "B", "text": "Create a new CI class specifically for non-discoverable attributes", "correct": false },
+      { "letter": "C", "text": "Use the CMDB Reconciliation Engine to update the attributes", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 15,
+    "question": "A Manager needs information on how to correctly establish relationships between Infrastructure CIs, Technology Management Offerings (Technical Service Offerings), and Application Services within the CMDB. Which CSDM domain would provide this information?",
+    "explanation": "The Service Delivery (Manage Technical Services) domain in CSDM provides guidance on relationships between Infrastructure CIs, Technology Management Offerings (Technical Service Offerings), and Application Services - the core delivery layer of CSDM.",
+    "options": [
+      { "letter": "A", "text": "Build and Integration (Build)", "correct": false },
+      { "letter": "B", "text": "Foundation", "correct": false },
+      { "letter": "C", "text": "Design and Planning (Design)", "correct": false },
+      { "letter": "D", "text": "Service Consumption (Sell / Consume)", "correct": false },
+      { "letter": "E", "text": "Service Delivery (Manage Technical Services)", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 16,
+    "question": "A CMDB Administrator seeks to understand the available tools for preventing, addressing, and remediating duplicate CIs. Drag and drop each feature with the corresponding outcome. Some options may not apply. (Features: Certification Tasks, CMDB Health Dashboard, De-Duplication Tasks, De-Duplication Templates, Duplicate CI Remediator)",
+    "explanation": "De-Duplication Tasks can be assigned to groups for resolving duplicate CIs. CMDB Health Dashboard offers insight into duplicate CIs within the CMDB (via Compliance KPI). De-Duplication Templates offer a solution to resolve de-duplication tasks in bulk. Duplicate CI Remediator provides a wizard to resolve de-duplication tasks individually. Certification Tasks doesn't apply to duplicate CI remediation.",
+    "options": [
+      { "letter": "A", "text": "De-Duplication Tasks → Can be assigned to groups for resolving duplicate CIs", "correct": true },
+      { "letter": "B", "text": "CMDB Health Dashboard → Offers insight into duplicate CIs within the CMDB", "correct": true },
+      { "letter": "C", "text": "De-Duplication Templates → Offers a solution to resolve de-duplication tasks in bulk", "correct": true },
+      { "letter": "D", "text": "Duplicate CI Remediator → Provides a wizard to resolve de-duplication tasks individually", "correct": true },
+      { "letter": "E", "text": "Certification Tasks → (does not apply)", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 17,
+    "question": "A CMDB Administrator uses the CMDB Data Foundations Dashboard to gain insights into the CMDB. The results display low scores for several metrics. Which actions can the CMDB Administrator take to improve the CMDB Health? (Choose 2 options)",
+    "explanation": "The CMDB Administrator should use the Remediation Playbooks linked beside each metric to address issues systematically, and focus on metric(s) with Critical and High priorities to maximize impact. Removing non-operational and retired CIs is not the proper approach (lifecycle management exists for this), and adjusting metrics via exclusion rules to artificially improve scores is not a recommended practice.",
+    "options": [
+      { "letter": "A", "text": "Use the Remediation Playbooks linked beside each metric", "correct": true },
+      { "letter": "B", "text": "Focus on metric(s) with Critical and High priorities", "correct": true },
+      { "letter": "C", "text": "Remove non-operational and retired CIs", "correct": false },
+      { "letter": "D", "text": "Adjust the metrics using exclusion rules to improve the scores", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 18,
+    "question": "A CMDB Administrator needs the fastest time to value solution for effectively ingesting, managing, and maintaining CIs and relationships. Which management tool will accomplish this to import Windows computer data from SCCM?",
+    "explanation": "The SCCM Service Graph Connector provides the fastest time to value as it's a pre-built, certified integration that uses IRE, robust transform engine, and follows CSDM guidance out of the box. JDBC with transform maps requires custom configuration. SCCM Usage Metering Spoke is for usage data. IntegrationHub ETL still requires more configuration than a Service Graph Connector.",
+    "options": [
+      { "letter": "A", "text": "Import set using JDBC data source connection to SCCM using transform maps", "correct": false },
+      { "letter": "B", "text": "SCCM Usage Metering Spoke", "correct": false },
+      { "letter": "C", "text": "SCCM Service Graph Connector", "correct": true },
+      { "letter": "D", "text": "IntegrationHub ETL connection to SCCM using Robust Transform Engine (RTE)", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 19,
+    "question": "An organization is updating the CMDB to include new asset types like IoT devices. Relevant CI classes need to be added and outdated ones need to be removed from the Principal Class filter to ensure accurate display in ITSM processes. Which roles are needed to add or remove classes? (Choose 2 options)",
+    "explanation": "To add or remove CI classes from the Principal Class filter, the personalize_dictionary role (for modifying the dictionary attributes) and the sn_cmdb_admin role (for CMDB administration) are required. cmdb_query_builder is for queries, and sn_csdm_admin is for CSDM-specific administration.",
+    "options": [
+      { "letter": "A", "text": "cmdb_query_builder", "correct": false },
+      { "letter": "B", "text": "personalize_dictionary", "correct": true },
+      { "letter": "C", "text": "sn_csdm_admin", "correct": false },
+      { "letter": "D", "text": "sn_cmdb_admin", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 20,
+    "question": "A Configuration Management team wants to confirm that all servers in the CMDB are correctly associated with their location. Which CMDB Data Manager policy type does the team create?",
+    "explanation": "The Certification policy in CMDB Data Manager validates that specific attribute values (like location) are correct on CIs. Attestation confirms ownership/existence by users. Retire, Delete, and Archive are end-of-life policies, not validation policies.",
+    "options": [
+      { "letter": "A", "text": "Retire", "correct": false },
+      { "letter": "B", "text": "Delete", "correct": false },
+      { "letter": "C", "text": "Attestation", "correct": false },
+      { "letter": "D", "text": "Certification", "correct": true },
+      { "letter": "E", "text": "Archive", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 21,
+    "question": "The Server [cmdb_ci_server] class uses a dynamic reconciliation rule of lowest value for the Disk Space (GB) field, while the Windows Server [cmdb_ci_win_server] class uses a dynamic reconciliation rule of most reported for the Disk Space (GB) field. Given the data sources that populate Windows Server data into the CMDB 360/Multisource CMDB (Tivoli=75, ServiceNow=75, LANDesk=50, Altiris=80): Which value would be added to the CMDB for the Disk Space (GB) field of a Windows Server [cmdb_ci_win_server] record?",
+    "explanation": "Since the Windows Server class has its own dynamic reconciliation rule (most reported value), and this child-class rule takes precedence, the value 75 wins because it appears most frequently in the data sources (Tivoli=75 and ServiceNow=75, while 50 and 80 appear only once each).",
+    "options": [
+      { "letter": "A", "text": "80", "correct": false },
+      { "letter": "B", "text": "75", "correct": true },
+      { "letter": "C", "text": "50", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 22,
+    "question": "An Asset Manager wants to ensure that Asset records and CI records are kept synchronized automatically. How does the Manager do this? (Choose 2 options)",
+    "explanation": "Synchronization between Asset and CI records is achieved by ensuring the business rule to update Asset fields on change on the CI table is active, and ensuring the business rule to update CI fields on change on the asset table is active. These bidirectional business rules keep both records in sync. One-to-one physical mapping is not required, and scheduled jobs off-hours is not the synchronization mechanism.",
+    "options": [
+      { "letter": "A", "text": "Ensure one-to-one physical mapping between Asset and CI", "correct": false },
+      { "letter": "B", "text": "Ensure that the business rule to update Asset fields on change on the CI table is active", "correct": true },
+      { "letter": "C", "text": "Ensure that scheduled jobs are run during off-business hours to ensure that sync happens", "correct": false },
+      { "letter": "D", "text": "Ensure that the business rule to update CI fields on change on the asset table is active", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 23,
+    "question": "User endpoint devices are imported into the CMDB and populate the 'Assigned to' [assigned_to] field on the Computer [cmdb_ci_computer] CI. The Asset team puts in a request for the Configuration Analysts to populate the 'Assigned to' field on the related Asset. What action does a Configuration Analyst take to achieve this in an automated way?",
+    "explanation": "The Asset-CI Field Mapping module is specifically designed for this purpose - creating mapping rules to replicate field values between assets and their associated CIs in an automated, supported way. Custom business rules are less maintainable, and hiding fields with dot-walking is a manual workaround not an automated solution.",
+    "options": [
+      { "letter": "A", "text": "Use the Asset-CI Field Mapping module to create a new rule to replicate the 'Assigned to' value between the asset and associated CI", "correct": true },
+      { "letter": "B", "text": "Configure a business rule on the computer table to use a script to populate the 'Assigned to' field on the asset based on insert or update in the computer class 'Assigned to' field", "correct": false },
+      { "letter": "C", "text": "Hide the 'Assigned to' field on the asset record and create a new field that dot walks to the related CI to get the 'Assigned to' value", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 24,
+    "question": "A retail organization needs to ensure that incidents affecting customer-facing services are resolved quickly to reduce potential revenue loss. Which CSDM attribute is used to prioritize these services?",
+    "explanation": "Business Criticality on the Service Offering is the CSDM attribute used to prioritize services and drive incident resolution priority. It directly indicates the business impact of the service offering being affected.",
+    "options": [
+      { "letter": "A", "text": "Assignment Group on the CI record", "correct": false },
+      { "letter": "B", "text": "Affected CIs in the Incident record", "correct": false },
+      { "letter": "C", "text": "Service classification in the Technical Service", "correct": false },
+      { "letter": "D", "text": "Business Criticality in the Service Offering", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 25,
+    "question": "The Change Management team in an organization wants to implement a Change across multiple CIs at the same time. Which field on the Change Request form needs to be populated with a dynamic CI group?",
+    "explanation": "The Configuration Item field on the Change Request can be populated with a dynamic CI group, allowing the change to apply to multiple CIs that match the group's filter criteria simultaneously.",
+    "options": [
+      { "letter": "A", "text": "Configuration Item", "correct": true },
+      { "letter": "B", "text": "Business Service", "correct": false },
+      { "letter": "C", "text": "Service Offering", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 26,
+    "question": "A company wants to track regulatory compliance. ServiceNow has an artifact type called an information object as part of the CSDM framework. What is the purpose of an information object?",
+    "explanation": "An Information Object in CSDM describes the logical data managed/processed by Business Applications - tracking data types for regulatory compliance, data classification, and similar use cases. It represents logical data tied to business applications.",
+    "options": [
+      { "letter": "A", "text": "It describes data in general on a group of Configuration Items.", "correct": false },
+      { "letter": "B", "text": "It describes the logical data to the Business Applications.", "correct": true },
+      { "letter": "C", "text": "It describes data exchanged between an API interface and an Application.", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 27,
+    "question": "Where can an administrator perform Natural Language Queries (NLQ)?",
+    "explanation": "Natural Language Queries (NLQ) are available in the CMDB Workspace, allowing administrators to query the CMDB using natural language phrasing instead of complex query builders.",
+    "options": [
+      { "letter": "A", "text": "CMDB Data Manager", "correct": false },
+      { "letter": "B", "text": "CI Class Manager", "correct": false },
+      { "letter": "C", "text": "CMDB Workspace", "correct": true },
+      { "letter": "D", "text": "CMDB Health Dashboard", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 28,
+    "question": "The following identification rule for a CI class has been defined (Hardware Rule with Identifier Entries: Serial Number [serial_number, serial_number_type] priority 100, Hardware [serial_number] priority 200, Hardware [name] priority 300, Network Adapter [mac_address, name] priority 400). Two new CI records are imported into the hardware class of the CMDB: CI1: The name of this CI record matches the name of an existing CI record in the CMDB. CI2: The IP address of this CI record matches the IP address of an existing CI record in the CMDB. Which is correct based on the identification rule and the imported CI records?",
+    "explanation": "CI1 will match because 'name' is a defined identifier entry (priority 300), so it will be updated with the matching record. CI2 will be inserted as a new record because IP address is NOT a defined identifier entry in this rule - IRE has no way to match it to an existing record using the configured identifiers.",
+    "options": [
+      { "letter": "A", "text": "CI1 will be updated with matching record and CI2 will be inserted as new record.", "correct": true },
+      { "letter": "B", "text": "CI1 and CI2 both will be inserted as new records.", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 29,
+    "question": "A CMDB Administrator is working in the CI Class Manager on the Basic Info tab. How can the class be set as a Principal Class?",
+    "explanation": "In the CI Class Manager on the Basic Info tab, the Principal Class is set by checking the Principal Class check box. This marks the class for inclusion in principal class filters used by ITSM processes.",
+    "options": [
+      { "letter": "A", "text": "Click the Principal Class UI Action button", "correct": false },
+      { "letter": "B", "text": "Check the Principal Class check box", "correct": true },
+      { "letter": "C", "text": "Select 'Yes' from the Principal Class choice list", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 30,
+    "question": "A Configuration Manager is implementing end to end service modeling and wants to get help on status and playbooks for improving the quality. What does the Configuration Manager reference to obtain guidance?",
+    "explanation": "The CSDM Data Foundation Dashboard provides guidance, status, and playbooks specifically for implementing CSDM and end-to-end service modeling. The CMDB Data Foundation Dashboard covers CMDB data quality in general, while the CSDM-specific dashboard is targeted at service modeling implementation.",
+    "options": [
+      { "letter": "A", "text": "CMDB Data Foundation Dashboard", "correct": false },
+      { "letter": "B", "text": "CMDB Workspace", "correct": false },
+      { "letter": "C", "text": "CSDM Data Foundation Dashboard", "correct": true },
+      { "letter": "D", "text": "Service Mapping Data Foundation Dashboard", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 31,
+    "question": "The Incident Process Owner asks which classes of CSDM are used on the Incident form. Which classes are appropriate? (Choose 2 options)",
+    "explanation": "On the Incident form, the appropriate CSDM classes are Service Offering (in the Service Offering field, representing what is consumed by the user) and Application Service (in the Configuration Item field, representing the technical service affected). Business Application is typically referenced through the Application Service relationship, and Service Portfolio is not used directly on the Incident form.",
+    "options": [
+      { "letter": "A", "text": "Business Application", "correct": false },
+      { "letter": "B", "text": "Service Offering", "correct": true },
+      { "letter": "C", "text": "Application Service", "correct": true },
+      { "letter": "D", "text": "Service Portfolio", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 32,
+    "question": "A CMDB Administrator needs to configure a new application identification rule that considers the potential for the same application installed more than once on the same server. Which is the best choice of a criterion attribute?",
+    "explanation": "When the same application can be installed multiple times on the same server, the Configuration File Path is the best criterion attribute as it uniquely identifies each installation instance (each install has a different file path). Configuration File Name and Version may be the same across installations, Class is the same, and Port may also be reused.",
+    "options": [
+      { "letter": "A", "text": "Configuration File Name", "correct": false },
+      { "letter": "B", "text": "Configuration File Path", "correct": true },
+      { "letter": "C", "text": "Class", "correct": false },
+      { "letter": "D", "text": "Version", "correct": false },
+      { "letter": "E", "text": "Port", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 33,
+    "question": "Where can a CMDB 360/Multisource CMDB Saved Query be viewed and created in the CMDB Workspace?",
+    "explanation": "CMDB 360/Multisource Saved Queries can be viewed and created from the Saved queries window on the CMDB 360 tab in the CMDB Workspace.",
+    "options": [
+      { "letter": "A", "text": "CMDB Query Builder", "correct": false },
+      { "letter": "B", "text": "Coverage window on the CMDB 360 tab", "correct": false },
+      { "letter": "C", "text": "Saved queries window on the CMDB 360 tab", "correct": true },
+      { "letter": "D", "text": "Saved queries window on the Insights tab", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 34,
+    "question": "A CMDB CI Class Owner responsible for the Windows Servers needs to manage the Windows Server class. Which CI Class Manager feature will help the CI Class Owner streamline this task?",
+    "explanation": "CI Favorites in the CI Class Manager allows users to mark frequently-managed classes as favorites for quick access. While 'Pinned Classes' sounds similar, the official ServiceNow feature is called CI Favorites which streamlines access to commonly managed classes.",
+    "options": [
+      { "letter": "A", "text": "Search CI Classes", "correct": false },
+      { "letter": "B", "text": "Pinned Classes", "correct": false },
+      { "letter": "C", "text": "CI Favorites", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 35,
+    "question": "A Configuration Management Governance team is transitioning from utilizing legacy CMDB status fields to CSDM life cycle status fields. Which table can be modified?",
+    "explanation": "The Life Cycle Mapping [life_cycle_mapping] table can be modified to customize the mapping between legacy status values and CSDM life cycle stage/status values. The Life Cycle Stages, Controls, and Stage Status tables are typically system-defined and not directly modified for custom mappings.",
+    "options": [
+      { "letter": "A", "text": "Life Cycle Stages [life_cycle_stage]", "correct": false },
+      { "letter": "B", "text": "Life Cycle Controls [life_cycle_control]", "correct": false },
+      { "letter": "C", "text": "Life Cycle Stage Status [life_cycle_stage_status]", "correct": false },
+      { "letter": "D", "text": "Life Cycle Mapping [life_cycle_mapping]", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 36,
+    "question": "A CMDB Administrator needs to prevent duplicate CI creation from import sets that load data into the CMDB from vendor shipment files containing CI information. How can the Administrator do this?",
+    "explanation": "Setting the system property to utilize the IRE within transform maps ensures all import set data is processed through the Identification and Reconciliation Engine, which prevents duplicates by applying identification rules. Coalesce on two mappings can cause duplicates if logic differs from IRE. CMDBTransformUtil API is a coding approach but not the simplest.",
+    "options": [
+      { "letter": "A", "text": "Create comparison rules in the IRE", "correct": false },
+      { "letter": "B", "text": "Use the CMDBTransformUtil API in the transform script", "correct": false },
+      { "letter": "C", "text": "Set the system property to utilize the IRE within transform maps", "correct": true },
+      { "letter": "D", "text": "Set the coalesce on two mappings within the transform map", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 37,
+    "question": "The CMDB Health Dashboard is based on three Key Performance Indicators (KPIs): Correctness, Compliance, and Completeness. Each KPI includes several sub-metrics. Drag the sub-metrics to the KPI. Some options may not apply. (Options: Audit, Stability, Required, Certify, Suggested, Orphan)",
+    "explanation": "Completeness measures Required attributes populated and Suggested attributes populated. Compliance measures Audit (no duplicates, identifier compliance) and Orphan CIs (relationship compliance). Correctness measures Stability (CIs updated regularly, not stale) and Certify (recently certified). Some options like Required map to Completeness, Audit/Orphan to Compliance, and Stability/Certify to Correctness.",
+    "options": [
+      { "letter": "A", "text": "Completeness → Required, Suggested", "correct": true },
+      { "letter": "B", "text": "Compliance → Audit, Orphan", "correct": true },
+      { "letter": "C", "text": "Correctness → Stability, Certify", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 38,
+    "question": "A CMDB Administrator needs to set up CMDB 360/Multisource CMDB. Drag and drop the system property to the functionality. Some options may not apply. (Functionalities: Enables logging for CMDB 360, Enables capturing CMDB 360 data for CIs from non-CMDB classes, Enables CMDB 360, Enables capturing CMDB 360 data for CIs from CMDB classes, Maximum number of CIs that can be included in a CMDB 360 recompute operation)",
+    "explanation": "glide.cmdb.logger.source.cmdb_multisource enables logging for CMDB 360. glide.identification_engine.multisource_enabled enables CMDB 360. glide.identification_engine.multisource_cmdb_ci_enabled enables capturing CMDB 360 data for CIs from CMDB classes. glide.identification_engine.multisource.recompute.max.ci.limit sets the maximum CIs in recompute. The non-CMDB classes capture option may not apply.",
+    "options": [
+      { "letter": "A", "text": "Enables logging for CMDB 360 → glide.cmdb.logger.source.cmdb_multisource", "correct": true },
+      { "letter": "B", "text": "Enables CMDB 360 → glide.identification_engine.multisource_enabled", "correct": true },
+      { "letter": "C", "text": "Enables capturing CMDB 360 data for CIs from CMDB classes → glide.identification_engine.multisource_cmdb_ci_enabled", "correct": true },
+      { "letter": "D", "text": "Maximum number of CIs in a CMDB 360 recompute operation → glide.identification_engine.multisource.recompute.max.ci.limit", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 39,
+    "question": "A CMDB Administrator notices that CIs do not have a support group. How can the support group be automatically populated and maintained on the CI record?",
+    "explanation": "The Technology Management Service Offering (Technical Service Offering) in CSDM is responsible for populating and maintaining the support group on associated CIs. This is part of the Crawl/Walk/Run/Fly CSDM adoption progression where Technical Service Offerings drive support group assignment.",
+    "options": [
+      { "letter": "A", "text": "Dynamic CI group", "correct": false },
+      { "letter": "B", "text": "Technology Management Service (Technical Service)", "correct": false },
+      { "letter": "C", "text": "CI Class Manager", "correct": false },
+      { "letter": "D", "text": "Technology Management Service Offering (Technical Service Offering)", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 40,
+    "question": "Where does a user with the appropriate role(s) review and manage the generated tasks after configuring CMDB Data Manager policies?",
+    "explanation": "Generated tasks from CMDB Data Manager policies are reviewed and managed in the CMDB Workspace under the My Work tab, where assigned tasks appear for the user to action.",
+    "options": [
+      { "letter": "A", "text": "CMDB Health Dashboard > Duplicate CIs tab", "correct": false },
+      { "letter": "B", "text": "CMDB Workspace > My Work tab", "correct": true },
+      { "letter": "C", "text": "CMDB Workspace > Management tab", "correct": false },
+      { "letter": "D", "text": "CMDB Health Dashboard > Audit tab", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 41,
+    "question": "A global enterprise integrates data from multiple discovery sources such as ServiceNow Discovery, SCCM, AWS, and manual uploads to populate its CMDB. However, each discovery source categorizes the same CIs differently, leading to duplicate records and inconsistencies across the system. As a result, the CMDB team is struggling with data accuracy and standardization. What actions does the CMDB team take to resolve the issue? (Choose 2 options)",
+    "explanation": "The CMDB team should use CI Class Manager to establish standardized CI classes and attributes across all discovery sources (defining the data model uniformly) and implement and use identification and reconciliation rules to avoid duplicates and standardize CI classification (ensuring IRE handles incoming data consistently). Allowing each source its own classes creates more inconsistency, and custom scripts are not the recommended approach.",
+    "options": [
+      { "letter": "A", "text": "Use CI Class Manager to establish standardized CI classes and attributes across all discovery sources", "correct": true },
+      { "letter": "B", "text": "Allow each discovery source to define its own CI class, even if it results in inconsistencies", "correct": false },
+      { "letter": "C", "text": "Implement and use identification and reconciliation rules to avoid duplicates and standardize CI classification", "correct": true },
+      { "letter": "D", "text": "Create a custom script to manually adjust incoming data before storing it in the CMDB", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 42,
+    "question": "A Configuration Manager working in the CMDB Workspace wants to see how CIs are connected to each other. Which tool can be used?",
+    "explanation": "The Unified Map in the CMDB Workspace is the modern visualization tool that shows how CIs are connected to each other, with the contextual side panel, toolbox, and various filters. Relationship Map is the older equivalent, and Business Service Map is specific to business service visualization.",
+    "options": [
+      { "letter": "A", "text": "Relationship Map", "correct": false },
+      { "letter": "B", "text": "Unified Map", "correct": true },
+      { "letter": "C", "text": "Business Service Map", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 43,
+    "question": "A CMDB team has noticed that some hardware CIs are missing the serial number information, making it difficult to maintain data accuracy. The team needs a structured approach to identify and address these gaps. Which accomplishes this task?",
+    "explanation": "The CMDB Data Foundation Playbook provides a structured approach to identify and remediate data quality issues including missing required attributes like serial numbers. CI Class Manager defines structure but doesn't drive remediation, and Service Graph Connectors ingest data but don't structure remediation of gaps.",
+    "options": [
+      { "letter": "A", "text": "CMDB Data Foundation Playbook", "correct": true },
+      { "letter": "B", "text": "CI Class Manager", "correct": false },
+      { "letter": "C", "text": "Service Graph Connectors", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 44,
+    "question": "A ServiceNow Administrator wants to implement Service Graph Connectors to provide integrations to many third-party solutions that the company wants integrated into the CMDB. Which categories of connectors are available to the Administrator? (Choose 2 options)",
+    "explanation": "Service Graph Connectors are organized into categories including Cloud (AWS, Azure, GCP) and DevOps (Jenkins, GitHub, etc.) among others. Workflow Automation and Observability are not standard SGC categories - though there are observability-related SGCs, the formal categorization aligns with Cloud and DevOps as primary categories.",
+    "options": [
+      { "letter": "A", "text": "Workflow Automation", "correct": false },
+      { "letter": "B", "text": "Cloud", "correct": true },
+      { "letter": "C", "text": "DevOps", "correct": true },
+      { "letter": "D", "text": "Observability", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 45,
+    "question": "Using CI Class Manager, the Tomcat identification rule has the following criterion attributes configured: Class, Install Directory. Which identifier entry configuration option must be checked to attempt a match using the Application identification rule if no match is found using the Tomcat identification rule?",
+    "explanation": "The 'Allow fallback to parent's rules' option allows IRE to attempt matching using the parent class identification rule (Application) if the more specific child rule (Tomcat) fails to find a match.",
+    "options": [
+      { "letter": "A", "text": "Applies to", "correct": false },
+      { "letter": "B", "text": "Independent", "correct": false },
+      { "letter": "C", "text": "Allow fallback to parent's rules", "correct": true },
+      { "letter": "D", "text": "Criterion attributes", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 47,
+    "question": "Drag and drop the product to its description. (Products: Agent Client Collector (ACC), ServiceNow Discovery, Service Graph Connectors, Service Mapping)",
+    "explanation": "ServiceNow Discovery automatically identifies devices and applications in the network, populating the CMDB with accurate and up-to-date information. Service Graph Connectors facilitate integration between ServiceNow and external systems to import and synchronize data. Service Mapping provides complete topology of services and shows how they are supported by underlying infrastructure and applications. Agent Client Collector (ACC) provides real-time visibility into endpoint configurations, populating the CMDB with accurate and up-to-date information.",
+    "options": [
+      { "letter": "A", "text": "ServiceNow Discovery → Automatically identifies devices and applications in the network", "correct": true },
+      { "letter": "B", "text": "Service Graph Connectors → Facilitates integration between ServiceNow and external systems", "correct": true },
+      { "letter": "C", "text": "Service Mapping → Complete topology of services and shows how they are supported by underlying infrastructure and applications", "correct": true },
+      { "letter": "D", "text": "Agent Client Collector (ACC) → Provides real-time visibility into endpoint configurations", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 48,
+    "question": "A Configuration Management team needs to prevent duplicate server records to avoid confusion among users. Server records are identified when they are processed via the Identification and Reconciliation Engine (IRE) using the configured identification rules. Where would these rules be configured?",
+    "explanation": "Identification rules are configured in the CI Class Manager, which is the centralized tool for managing CI class definitions including identifiers, reconciliation rules, and class hierarchy.",
+    "options": [
+      { "letter": "A", "text": "CMDB Health Dashboard", "correct": false },
+      { "letter": "B", "text": "CMDB Workspace", "correct": false },
+      { "letter": "C", "text": "CMDB CI Class Manager", "correct": true },
+      { "letter": "D", "text": "CMDB Data Manager", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 49,
+    "question": "The CMDB Administrator has been asked to establish Configuration Management with a functional CMDB. Which factor is most critical for successfully operationalizing the CMDB in ServiceNow?",
+    "explanation": "Establishing clear governance and continuously monitoring CMDB health is the most critical factor for a functional CMDB. Automated discovery alone, populating with as much data as possible (which leads to clutter), and allowing IT teams to modify records freely (which compromises data integrity) are anti-patterns.",
+    "options": [
+      { "letter": "A", "text": "Establishing clear governance and continuously monitoring CMDB health", "correct": true },
+      { "letter": "B", "text": "Relying on automated discovery tools to maintain and update CMDB records", "correct": false },
+      { "letter": "C", "text": "Populating the CMDB with as much data as possible to ensure a comprehensive inventory of CIs", "correct": false },
+      { "letter": "D", "text": "Allowing IT teams to modify CMDB records as needed to promote flexibility in data management", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 50,
+    "question": "A Configuration Management Process Owner needs to configure Data Manager for policy tasks to be correctly assigned and aligned with the group attribute assigned to a class in CI Class Manager. Which is the recommended field to be used for a policy task assignment?",
+    "explanation": "The Managed by group is the recommended field for CMDB Data Manager policy task assignment, as it aligns with the CI Class Manager group attribute and represents the group responsible for managing/maintaining the CI data quality.",
+    "options": [
+      { "letter": "A", "text": "Approval group", "correct": false },
+      { "letter": "B", "text": "Managed by group", "correct": true },
+      { "letter": "C", "text": "Change group", "correct": false },
+      { "letter": "D", "text": "Support group", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 51,
+    "question": "A CMDB CI Class Owner has been asked to change the icon for the UNIX Server class. Which CI Class Manager tab can the owner use to change the icon for the class?",
+    "explanation": "The Basic Info tab in CI Class Manager contains the class-level configuration including the icon, label, description, and Principal Class checkbox.",
+    "options": [
+      { "letter": "A", "text": "Basic Info", "correct": true },
+      { "letter": "B", "text": "Suggested Relationships", "correct": false },
+      { "letter": "C", "text": "CI List", "correct": false },
+      { "letter": "D", "text": "Attributes", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 52,
+    "question": "An organization is using CMDB Query Builder to find all application services with a database that has incidents and all infrastructure in those application services. Which steps does the organization take to build this query? (Choose 2 options)",
+    "explanation": "The organization should use a Service Mapping Query to include non-CMDB tables like the Incident table (Service Mapping Queries can extend beyond CMDB tables) and use a CMDB Query to include application services and their related infrastructure (CMDB Query handles CMDB CI relationships). Adding non-CMDB tables to a regular CMDB Query isn't supported, and using Service Mapping Query alone for incidents isn't the complete picture.",
+    "options": [
+      { "letter": "A", "text": "Add a non-CMDB table to the query", "correct": false },
+      { "letter": "B", "text": "Use a Service Mapping Query to include non-CMDB tables like the Incident table", "correct": true },
+      { "letter": "C", "text": "Use a Service Mapping Query to find all incidents related to the database", "correct": false },
+      { "letter": "D", "text": "Use a CMDB Query to include application services and their related infrastructure", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 53,
+    "question": "A CMDB Administrator has installed a Service Graph Connector (SGC), and then made customizations to the mappings. Which is a consequence of this action?",
+    "explanation": "When a customer customizes a Service Graph Connector's mappings, the customizations are not supported by ServiceNow (out-of-the-box SGC certification only applies to unmodified mappings), and the customer becomes responsible for supporting their own customized SGC.",
+    "options": [
+      { "letter": "A", "text": "The customized mappings are not supported by ServiceNow, and the customer is responsible for supporting their own customized SGC.", "correct": true },
+      { "letter": "B", "text": "The customization will prevent the SGC from executing without an approval record attached to the affected mapping record.", "correct": false },
+      { "letter": "C", "text": "Fields populated by a customization will have a special tag associated with them in the CMDB.", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 54,
+    "question": "Which ServiceNow solutions automatically create relationships between CI Applications that are part of an Application Service? (Choose 2 options)",
+    "explanation": "Service Mapping automatically creates relationships between CIs that are part of an Application Service using top-down mapping and patterns. ServiceNow Discovery also creates relationships between discovered CIs (host-to-application, application-to-process, etc.) that form the Application Service topology. IntegrationHub ETL, Data Manager, and Event Management don't automatically create these relationships.",
+    "options": [
+      { "letter": "A", "text": "IntegrationHub ETL", "correct": false },
+      { "letter": "B", "text": "Service Mapping", "correct": true },
+      { "letter": "C", "text": "Data Manager", "correct": false },
+      { "letter": "D", "text": "Event Management", "correct": false },
+      { "letter": "E", "text": "Discovery", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 55,
+    "question": "A Configuration Manager responsible for a specific region wants to use the CMDB Health Dashboard to improve the data quality of the CMDB for that region. The Configuration Manager only sees the overall score and grouped by CI Class. How can the Configuration Manager get a score for regionally relevant CIs?",
+    "explanation": "Creating CMDB groups with type 'health' filtered by region enables the CMDB Health Dashboard to display scores for those grouped (regional) CIs. CMDB Health groups of type 'health' are specifically designed for this scoring purpose.",
+    "options": [
+      { "letter": "A", "text": "Create CMDB groups with type, health, by region", "correct": true },
+      { "letter": "B", "text": "Customize the CMDB Health Dashboard scheduled jobs to group the results by region", "correct": false },
+      { "letter": "C", "text": "On the CMDB health settings, activate the option, Group scores by region", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 56,
+    "question": "The CMDB Administrator group seeks to filter specific CI classes that display on the CMDB Health Dashboard. This ensures that only relevant data is displayed, excluding items that are not ready for management. Which feature can the group utilize to achieve this goal?",
+    "explanation": "Health Inclusion Rules allow administrators to filter which CI classes are included in CMDB Health Dashboard calculations and display, excluding classes not ready for management. Data Refresh Rules, Reconciliation Rules, and Identification Rules serve different purposes.",
+    "options": [
+      { "letter": "A", "text": "Health Inclusion Rules", "correct": true },
+      { "letter": "B", "text": "Data Refresh Rules", "correct": false },
+      { "letter": "C", "text": "Reconciliation Rules", "correct": false },
+      { "letter": "D", "text": "Identification Rules", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 57,
+    "question": "ServiceNow provides a suite of CMDB management tools designed to effectively ingest, manage, and maintain CIs and relationships. Drag and drop the design architecture to its management tool. Some options may not apply. (Architectures: Organization-built solution using transform maps, Automated agent-based solution running patterns, Automated agentless solution running patterns, Third-party integrations from other vendors, Pre-built store integration solutions that require minimal customization)",
+    "explanation": "Agent Client Collector = Automated agent-based solution running patterns. Import Sets = Organization-built solution using transform maps. Service Graph Connector = Pre-built store integration solutions that require minimal customization. ServiceNow Discovery = Automated agentless solution running patterns. The 'Third-party integrations from other vendors' option may not apply directly to a specific ServiceNow tool.",
+    "options": [
+      { "letter": "A", "text": "Agent Client Collector → Automated agent-based solution running patterns", "correct": true },
+      { "letter": "B", "text": "Import Sets → Organization-built solution using transform maps", "correct": true },
+      { "letter": "C", "text": "Service Graph Connector → Pre-built store integration solutions that require minimal customization", "correct": true },
+      { "letter": "D", "text": "ServiceNow Discovery → Automated agentless solution running patterns", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 58,
+    "question": "Which shows the most complete list of policy types that are provided by the CMDB Data Manager?",
+    "explanation": "The CMDB Data Manager provides the complete set of policy types: Retire, Archive, Attestation, Certification, and Delete. This covers both end-of-life policies (Retire, Archive, Delete) and data validation policies (Attestation, Certification).",
+    "options": [
+      { "letter": "A", "text": "Retire, Archive, Attestation, Certification, and Delete", "correct": true },
+      { "letter": "B", "text": "Archive and Delete", "correct": false },
+      { "letter": "C", "text": "Delete, Attestation, Retire, and Certification", "correct": false },
+      { "letter": "D", "text": "Attestation, Retire, and Certification", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 59,
+    "question": "A CMDB Administrator wants to leverage dynamic reconciliation rules. Which feature must be enabled?",
+    "explanation": "Dynamic reconciliation rules are a feature of CMDB 360/Multisource CMDB. Enabling CMDB 360/Multisource CMDB activates the ability to use dynamic reconciliation rules per class (such as lowest value, most reported, etc.).",
+    "options": [
+      { "letter": "A", "text": "Reconciliation Rules", "correct": false },
+      { "letter": "B", "text": "CMDB Workspace", "correct": false },
+      { "letter": "C", "text": "CMDB Data Manager", "correct": false },
+      { "letter": "D", "text": "CMDB 360/Multisource CMDB", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 60,
+    "question": "How is the CMDB aligned to business processes? (Choose 2 options)",
+    "explanation": "The CMDB aligns to business processes by enhancing decision-making and operational efficiency across the organization (informed business decisions based on accurate CI data) and providing a centralized view of configuration items and their relationships (single source of truth). It doesn't extend service delivery to all enterprise departments nor specifically enable CFO/CIO software license tracking - those are different functions.",
+    "options": [
+      { "letter": "A", "text": "Extends service delivery management to all enterprise departments", "correct": false },
+      { "letter": "B", "text": "Enhances decision-making and operational efficiency across the organization", "correct": true },
+      { "letter": "C", "text": "Enables the CFO/CIO to track software licenses", "correct": false },
+      { "letter": "D", "text": "Provides a centralized view of configuration items and their relationships", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 61,
+    "question": "A Configuration Manager needs to ingest third-party CIs into the CMDB. Which method minimizes the risk of technical debt?",
+    "explanation": "Service Graph Connector minimizes technical debt because it's a pre-built, ServiceNow-certified integration that uses IRE, follows CSDM, and is maintained by ServiceNow or the vendor. Table API, vendor-provided custom integrations, and Import Sets with Transform Maps all require custom code and configuration that creates ongoing maintenance burden (technical debt).",
+    "options": [
+      { "letter": "A", "text": "Table API", "correct": false },
+      { "letter": "B", "text": "Vendor-provided integration", "correct": false },
+      { "letter": "C", "text": "Service Graph Connector", "correct": true },
+      { "letter": "D", "text": "Import Sets and Transform Maps", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 62,
+    "question": "What is the relationship between an application and a server?",
+    "explanation": "The correct relationship is Application > Runs on::Runs > Server. The parent (Server) Runs the application, and the child (Application) Runs on the server. This bidirectional relationship label follows ServiceNow's standard CMDB relationship taxonomy.",
+    "options": [
+      { "letter": "A", "text": "Application > Runs on::Runs > Server", "correct": true },
+      { "letter": "B", "text": "Application > Uses::Used by > Server", "correct": false },
+      { "letter": "C", "text": "Application > Used by::Uses > Server", "correct": false },
+      { "letter": "D", "text": "Application > Runs::Runs On > Server", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 63,
+    "question": "How does a CMDB Administrator use the ServiceNow Platform to ensure the data quality associated with CIs in the CMDB?",
+    "explanation": "The CMDB Workspace is the centralized platform where a CMDB Administrator monitors and manages data quality, with tools like CMDB Health Dashboard, de-duplication, NLQ, etc. It's the comprehensive interface for ensuring CMDB data quality on the ServiceNow Platform.",
+    "options": [
+      { "letter": "A", "text": "Data Quality Business Rule", "correct": false },
+      { "letter": "B", "text": "CMDB Workspace", "correct": true },
+      { "letter": "C", "text": "Data Quality Scheduled Job", "correct": false },
+      { "letter": "D", "text": "CMDB Audit Business Rule", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 64,
+    "question": "The ITSM Manager wants to use Technology Management Offerings (Technical Service Offerings) to populate the support group of associated CIs. What CSDM stage would this be completed in?",
+    "explanation": "Using Technology Management Offerings (Technical Service Offerings) to populate support groups is part of the Walk stage in the CSDM Crawl-Walk-Run-Fly adoption progression. Crawl is foundational, Walk introduces Technical Service Offerings and support group automation, Run extends to business services, and Fly is full implementation.",
+    "options": [
+      { "letter": "A", "text": "Crawl", "correct": false },
+      { "letter": "B", "text": "Run", "correct": false },
+      { "letter": "C", "text": "Fly", "correct": false },
+      { "letter": "D", "text": "Walk", "correct": true },
+      { "letter": "E", "text": "Foundation", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 65,
+    "question": "A Configuration Manager is reviewing the life cycle of CIs to ensure data accuracy, consistency, and relevance. The manager reviews the legacy status values and their equivalent CSDM life cycle stage and life cycle stage status values. Where are these reviewed?",
+    "explanation": "The Life cycle mappings module is where legacy status values are mapped to and reviewed against equivalent CSDM life cycle stage and life cycle stage status values. This is where the translation between legacy and CSDM lifecycle is configured and audited.",
+    "options": [
+      { "letter": "A", "text": "Life cycle properties", "correct": false },
+      { "letter": "B", "text": "Life cycle choice list", "correct": false },
+      { "letter": "C", "text": "Life cycle mappings", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 66,
+    "question": "A CMDB Administrator is using the Duplicate CI Remediator to address a de-duplication task. On the first tab of the wizard, the Main CI is selected. Which attributes are used to identify the Main CI? (Choose 2 options)",
+    "explanation": "The Duplicate CI Remediator uses Oldest Created (the longest-existing record is typically the canonical one) and Most Related Items (the record with the most relationships is typically the actively-used one) to identify the Main CI. Newest Created and Least Related Items would identify the duplicates to merge into the Main, not the Main itself.",
+    "options": [
+      { "letter": "A", "text": "Oldest Created", "correct": true },
+      { "letter": "B", "text": "Newest Created", "correct": false },
+      { "letter": "C", "text": "Least Related Items", "correct": false },
+      { "letter": "D", "text": "Most Related Items", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 67,
+    "question": "A CMDB Administrator wants to use the CMDB and CSDM Data Foundations Dashboard. Where can the Administrator obtain the dashboard?",
+    "explanation": "The CMDB and CSDM Data Foundations Dashboard is a free application available on the ServiceNow Store. It is not paid, not on the Innovation Lab specifically for this, and not active by default.",
+    "options": [
+      { "letter": "A", "text": "It is a free application on the ServiceNow Innovation Lab.", "correct": false },
+      { "letter": "B", "text": "It is a paid application on the ServiceNow Store.", "correct": false },
+      { "letter": "C", "text": "It is a free application on the ServiceNow Store.", "correct": true },
+      { "letter": "D", "text": "It is active by default.", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 68,
+    "question": "A Platform Owner is building the governance team to support the CSDM. Drag the domain to the roles that make up the governance team. (Domains: Design Domain, Foundation Domain, Portfolio Domain, Technical Domain)",
+    "explanation": "Portfolio Domain (Sell/Consume) governance includes Service Owner(s) and Platform Owner. Technical Domain (Service Delivery) governance includes Technology Service Owner(s), Application Service Owner(s), and Platform Owner. Design Domain governance includes Enterprise Architect(s) and Platform Owner. Foundation Domain governance includes Enterprise Architect(s), Data Steward(s), Process Owner(s), and Platform Owner.",
+    "options": [
+      { "letter": "A", "text": "Portfolio Domain → Service Owner(s), Platform Owner", "correct": true },
+      { "letter": "B", "text": "Technical Domain → Technology Service Owner(s), Application Service Owner(s), Platform Owner", "correct": true },
+      { "letter": "C", "text": "Design Domain → Enterprise Architect(s), Platform Owner", "correct": true },
+      { "letter": "D", "text": "Foundation Domain → Enterprise Architect(s), Data Steward(s), Process Owner(s), Platform Owner", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 69,
+    "question": "An Enterprise Architect needs to help the CMDB owner understand the benefits of CSDM. Drag the CSDM domains to the respective benefits. (Domains: Foundation, Design and Planning, Service Consumption, Service Delivery)",
+    "explanation": "Design and Planning: Understand CIs related to business applications and related capabilities, identify redundancies, monitor costs, and make better investment around roadmap. Service Delivery: Understand technical services, technical service offerings, service support and all relationships to underlying technology CIs. Service Consumption: Understand business services and ownership, cost, scope of what to the business/consumer and request access to the business services. Foundation: Use the base system tables when implementing the CSDM to derive highest value from ServiceNow products and the Now Platform.",
+    "options": [
+      { "letter": "A", "text": "Design and Planning → Understand CIs related to business application and related capabilities, identify redundancies, monitor costs and make better investment around roadmap", "correct": true },
+      { "letter": "B", "text": "Service Delivery → Understand technical services, technical service offerings, service support and all relationships to underlying technology CIs", "correct": true },
+      { "letter": "C", "text": "Service Consumption → Understand business services and ownership, cost, scope of what to the business/consumer and request access to the business services", "correct": true },
+      { "letter": "D", "text": "Foundation → Use the base system tables when implementing the CSDM to derive highest value from ServiceNow products and the Now Platform", "correct": true }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 70,
+    "question": "A CMDB Administrator, viewing the CMDB Data Foundations Dashboard, notices the Unique Locations Result percentage low. What is the recommended process from the associated playbook to correct this issue?",
+    "explanation": "The recommended process is to review both locations, update CIs with the correct location, and delete the duplicate location. This careful manual approach ensures data accuracy by validating which location is correct before deletion, rather than blindly retaining one based on naming convention or using automated duplicate remediator on locations.",
+    "options": [
+      { "letter": "A", "text": "Retain the location that matches the organization's standard naming convention, and delete the duplicate without further validation", "correct": false },
+      { "letter": "B", "text": "Keep both locations as either can be used as a valid alternate location", "correct": false },
+      { "letter": "C", "text": "Review both locations, update CIs with the correct location and delete the duplicate location", "correct": true },
+      { "letter": "D", "text": "Use the Duplicate CI Remediator to merge the duplicate location records", "correct": false }
+    ]
+  },
+  {
+    "exam": "CIS-DF",
+    "questionNumber": 71,
+    "question": "A CMDB Manager wants to start adding CSDM design and planning (design) domain components into the CMDB. Who is involved in this exercise? (Choose 2 options)",
+    "explanation": "The CSDM Design and Planning (Design) domain involves the Enterprise Architect (responsible for business application architecture and capability mapping) and the Application Owner (responsible for the business applications being mapped). Application Service Owner and Business Relationship Manager are typically more involved in Service Delivery and Service Consumption domains respectively.",
+    "options": [
+      { "letter": "A", "text": "Application Service Owner", "correct": false },
+      { "letter": "B", "text": "Application Owner", "correct": true },
+      { "letter": "C", "text": "Enterprise Architect", "correct": true },
+      { "letter": "D", "text": "Business Relationship Manager", "correct": false }
+    ]
+  }
+]

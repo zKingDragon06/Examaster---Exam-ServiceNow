@@ -1,0 +1,16 @@
+{
+  "name": "servicenow-simulator",
+  "version": "1.0.0",
+  "description": "ServiceNow Certification Exam Simulator — Local",
+  "scripts": {
+    "setup": "cd backend && npm install && cd ../frontend && npm install && echo '\\n✅ Dependencies installed!'",
+    "seed": "cd backend && npm run seed",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently -n 'API,APP' -c 'cyan,magenta' 'npm run backend' 'npm run frontend'",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

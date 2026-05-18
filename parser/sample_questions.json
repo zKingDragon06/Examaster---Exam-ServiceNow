@@ -1,0 +1,182 @@
+[
+  {
+    "exam": "CSA",
+    "questionNumber": 1,
+    "question": "Which module in ServiceNow is primarily used to manage and track IT service requests submitted by end users?",
+    "explanation": "Service Request Management is the module specifically designed for end users to submit and track service requests through the Service Catalog. It differs from Incident Management, which handles unplanned disruptions. Requests go through an approval and fulfillment workflow defined in the catalog items.",
+    "options": [
+      { "letter": "A", "text": "Problem Management", "correct": false },
+      { "letter": "B", "text": "Change Management", "correct": false },
+      { "letter": "C", "text": "Service Request Management", "correct": true },
+      { "letter": "D", "text": "Asset Management", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 2,
+    "question": "In ServiceNow, what is the correct term for a record that stores configuration details about a hardware or software component?",
+    "explanation": "A Configuration Item (CI) is any component that needs to be managed to deliver an IT service. CIs are stored in the CMDB and can represent hardware, software, networks, people, or documentation.",
+    "options": [
+      { "letter": "A", "text": "Incident", "correct": false },
+      { "letter": "B", "text": "Configuration Item (CI)", "correct": true },
+      { "letter": "C", "text": "Task", "correct": false },
+      { "letter": "D", "text": "Knowledge Article", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 3,
+    "question": "Which ServiceNow feature allows administrators to control what data users can see and do based on their role?",
+    "explanation": "Access Control Lists (ACLs) are the primary security mechanism in ServiceNow. They define who can read, write, create, or delete records in specific tables or fields. ACLs are evaluated at runtime and can use scripts for complex logic.",
+    "options": [
+      { "letter": "A", "text": "Business Rules", "correct": false },
+      { "letter": "B", "text": "UI Policies", "correct": false },
+      { "letter": "C", "text": "Access Control Lists (ACLs)", "correct": true },
+      { "letter": "D", "text": "Client Scripts", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 4,
+    "question": "What is the purpose of a Business Rule in ServiceNow?",
+    "explanation": "Business Rules run server-side JavaScript automatically when a database record is inserted, updated, deleted, or queried. Unlike Client Scripts (which run in the browser), Business Rules have full access to server-side APIs like GlideRecord and GlideSystem.",
+    "options": [
+      { "letter": "A", "text": "To control the appearance of forms on the client side", "correct": false },
+      { "letter": "B", "text": "To run server-side logic when a record is inserted, updated, deleted, or queried", "correct": true },
+      { "letter": "C", "text": "To restrict access to specific tables and fields", "correct": false },
+      { "letter": "D", "text": "To display contextual help to users", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 5,
+    "question": "Which of the following is NOT a valid state for an Incident in ServiceNow OOTB configuration?",
+    "explanation": "Out-of-the-box Incidents have: New, In Progress, On Hold, Resolved, and Closed. 'Pending Approval' belongs to Change Management and Service Requests — not the default Incident state model.",
+    "options": [
+      { "letter": "A", "text": "New", "correct": false },
+      { "letter": "B", "text": "In Progress", "correct": false },
+      { "letter": "C", "text": "Pending Approval", "correct": true },
+      { "letter": "D", "text": "Resolved", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 6,
+    "question": "What does CMDB stand for in the context of ServiceNow?",
+    "explanation": "The Configuration Management Database (CMDB) stores information about all IT assets and their relationships. In ServiceNow it is built on the cmdb_ci table hierarchy, enabling impact analysis, root cause analysis, and supporting ITIL processes.",
+    "options": [
+      { "letter": "A", "text": "Configuration Management Data Bridge", "correct": false },
+      { "letter": "B", "text": "Configuration Management Database", "correct": true },
+      { "letter": "C", "text": "Change Management Data Board", "correct": false },
+      { "letter": "D", "text": "Content Management Database", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 7,
+    "question": "Which scripting object in ServiceNow provides methods to interact with the current user's session and preferences?",
+    "explanation": "The GlideSystem object (gs) is the primary server-side utility in ServiceNow, providing gs.getUserID(), gs.hasRole(), gs.log(), gs.now(), and more. It is available in Business Rules and all server-side scripts. g_user is the client-side equivalent with fewer capabilities.",
+    "options": [
+      { "letter": "A", "text": "gs (GlideSystem)", "correct": true },
+      { "letter": "B", "text": "current (GlideRecord)", "correct": false },
+      { "letter": "C", "text": "g_form (GlideForm)", "correct": false },
+      { "letter": "D", "text": "g_user (GlideUser)", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 8,
+    "question": "In ServiceNow, what is a 'Transform Map' used for?",
+    "explanation": "A Transform Map defines how fields in an Import Set (staging table) map to fields in a target table. The import pipeline flows as: Data Source → Import Set → Transform Map → Target Table. Field maps can use coalesce to match existing records and avoid duplicates.",
+    "options": [
+      { "letter": "A", "text": "Converting UI themes between instances", "correct": false },
+      { "letter": "B", "text": "Mapping imported data fields to target table fields during import", "correct": true },
+      { "letter": "C", "text": "Transforming workflow states", "correct": false },
+      { "letter": "D", "text": "Converting scripts between scopes", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 9,
+    "question": "Which type of ServiceNow update set contains customizations and configurations that can be moved between instances?",
+    "explanation": "Update Sets capture customizations (scripts, forms, tables, etc.) made in one instance so they can be moved to another. They do NOT capture data records. The workflow is: export from source → import to target → preview → commit.",
+    "options": [
+      { "letter": "A", "text": "Patch Set", "correct": false },
+      { "letter": "B", "text": "Migration Set", "correct": false },
+      { "letter": "C", "text": "Update Set", "correct": true },
+      { "letter": "D", "text": "Change Set", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 10,
+    "question": "What is the primary purpose of the Service Catalog in ServiceNow?",
+    "explanation": "The Service Catalog is a self-service portal where users browse and request IT and business services. Each item has a defined fulfillment workflow, variables to collect input, and optional approvals — reducing direct IT involvement for routine requests.",
+    "options": [
+      { "letter": "A", "text": "To store all CMDB configuration items", "correct": false },
+      { "letter": "B", "text": "To provide a self-service portal where users can request services and products", "correct": true },
+      { "letter": "C", "text": "To manage SLA definitions and calculations", "correct": false },
+      { "letter": "D", "text": "To display real-time dashboards for IT managers", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 11,
+    "question": "Which of the following correctly describes a 'Client Script' in ServiceNow?",
+    "explanation": "Client Scripts are JavaScript running in the user's browser reacting to form events: onLoad (form opens), onChange (field changes), onSubmit (form saved). They use the g_form API. Since they run client-side, they cannot directly query the database — use GlideAjax to call server-side code when needed.",
+    "options": [
+      { "letter": "A", "text": "JavaScript that runs on the server when records are modified", "correct": false },
+      { "letter": "B", "text": "JavaScript that runs in the user's browser to control form behavior", "correct": true },
+      { "letter": "C", "text": "A script that controls access to records and fields", "correct": false },
+      { "letter": "D", "text": "A Python script used for data integration", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 12,
+    "question": "What is the difference between 'onLoad' and 'onChange' client script types in ServiceNow?",
+    "explanation": "onLoad fires once when the form opens — used to set initial states or defaults. onChange fires whenever a specific field value changes — used to react to user input and update other fields. Both are client-side and use g_form, but serve distinct purposes.",
+    "options": [
+      { "letter": "A", "text": "onLoad fires when saving a record; onChange fires when opening it", "correct": false },
+      { "letter": "B", "text": "onLoad fires when a form is first loaded; onChange fires when a specific field value changes", "correct": true },
+      { "letter": "C", "text": "Both fire at the same time but with different priorities", "correct": false },
+      { "letter": "D", "text": "onLoad is server-side only; onChange is client-side only", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 13,
+    "question": "In ServiceNow, what is a 'Scheduled Job'?",
+    "explanation": "Scheduled Jobs (Scheduled Script Executions) are server-side scripts that run automatically at defined intervals — hourly, daily, weekly, or custom CRON. Common uses: digest emails, record cleanup, data sync with external systems. They run in the background without user interaction.",
+    "options": [
+      { "letter": "A", "text": "An automated workflow triggered by a user action", "correct": false },
+      { "letter": "B", "text": "A server-side script that runs automatically at specified time intervals", "correct": true },
+      { "letter": "C", "text": "A recurring task assigned to a specific user", "correct": false },
+      { "letter": "D", "text": "A SLA timer that tracks response times", "correct": false }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 14,
+    "question": "Which ServiceNow feature enables real-time communication between the platform and external systems without polling?",
+    "explanation": "IntegrationHub Webhooks allow external systems to push data to ServiceNow instantly when an event occurs, eliminating the need for periodic polling. REST APIs require polling. MID Servers bridge network gaps but don't eliminate polling. Webhooks are event-driven and fire immediately.",
+    "options": [
+      { "letter": "A", "text": "REST API Polling", "correct": false },
+      { "letter": "B", "text": "MID Server", "correct": false },
+      { "letter": "C", "text": "Scripted REST API", "correct": false },
+      { "letter": "D", "text": "IntegrationHub Webhooks", "correct": true }
+    ]
+  },
+  {
+    "exam": "CSA",
+    "questionNumber": 15,
+    "question": "What does SLA stand for and what is its primary purpose in ServiceNow?",
+    "explanation": "A Service Level Agreement (SLA) is a contract defining expected service levels. In ServiceNow, SLAs attach to records and calculate timers for response and resolution times. When a threshold is breached, ServiceNow can automatically escalate, notify, or trigger workflows.",
+    "options": [
+      { "letter": "A", "text": "System Level Agreement — defines hardware performance benchmarks", "correct": false },
+      { "letter": "B", "text": "Service Level Agreement — defines the expected response and resolution times for incidents and requests", "correct": true },
+      { "letter": "C", "text": "Software Licensing Arrangement — controls application access", "correct": false },
+      { "letter": "D", "text": "Security Layer Authentication — manages user login protocols", "correct": false }
+    ]
+  }
+]

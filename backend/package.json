@@ -1,0 +1,16 @@
+{
+  "name": "servicenow-simulator-backend",
+  "version": "1.0.0",
+  "description": "ServiceNow Exam Simulator - REST API",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/db/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
